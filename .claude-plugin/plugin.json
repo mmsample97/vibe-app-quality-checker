@@ -1,13 +1,12 @@
 {
   "name": "m97-vibe-app-quality-checker",
   "displayName": "Vibe App Quality Checker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check an AI-built app for 5 common quality problems before launch, with evidence and fixes.",
   "author": {
     "name": "Mustafa Morkas"
   },
   "license": "MIT",
-  "icon": "./.claude-plugin/icon.png",
   "homepage": "https://github.com/mmsample97/vibe-app-quality-checker",
   "repository": "https://github.com/mmsample97/vibe-app-quality-checker",
   "documentationUrl": "https://github.com/mmsample97/vibe-app-quality-checker",
